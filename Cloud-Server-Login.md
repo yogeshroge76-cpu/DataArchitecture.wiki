@@ -1,0 +1,1 @@
+# PuTTY is a software which offers SSH to connect to a cloud PC of non windows OS.
